@@ -1,5 +1,7 @@
 # Aether Messenger
 
+> **Status: parked** (Nov 2026). Not in active development; fixes only if something breaks.
+
 Modern, free and open source Android messaging client focused on excellent reaction support, clean Material You design, and GrapheneOS compatibility. Built on standard Android SMS/MMS APIs as a foundation for advanced messaging.
 
 **Important limitations (read this first):**

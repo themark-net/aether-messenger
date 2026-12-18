@@ -118,4 +118,4 @@ GrapheneOS themselves have said building an alternative is “extremely hard” 
 If a viable open RCS stack emerges (or GrapheneOS ships their planned client), we can replace the stub in RcsManager with real calls without touching the rest of the app.
 
 ## License
-AGPL-3.0 or later (or your preferred strong copyleft). See LICENSE file.
+Apache-2.0. See `LICENSE` and `NOTICE`.
